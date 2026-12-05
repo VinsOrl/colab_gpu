@@ -4,7 +4,7 @@
 
 This guide takes you from a blank Colab Pro G4 session (RTX PRO 6000 Blackwell, 96 GB) to any harness agent (for me: Hermes Agent) on your own Ubuntu machine talking to any LLM with its default context. For me, I use Qwen4-35B-A3B at 1M context, with tool calling.
 
-> **NOTES:** All the steps explained are based on personal trial and error testing. If you encounter any issues, please message me at `<your-contact-email>`.
+> **NOTES:** All the steps explained are based on personal trial and error testing. If you encounter any issues, please message me at `kelvin277orlin@gmail.com`.
 
 ## Overview
 
