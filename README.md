@@ -1,3 +1,5 @@
+[English](README.md) | [繁體中文](README.zh-TW.md)
+
 # LIFEHACK: Run Any LLM You Want on Colab with vLLM and use it from your PC
 
 This guide takes you from a blank Colab Pro G4 session (RTX PRO 6000 Blackwell, 96 GB) to any harness agent (for me: Hermes Agent) on your own Ubuntu machine talking to any LLM with its default context. For me, I use Qwen4-35B-A3B at 1M context, with tool calling.
