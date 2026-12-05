@@ -4,7 +4,7 @@
 
 本指南帶你從一個全新的 Colab Pro G4 工作階段（RTX PRO 6000 Blackwell，96 GB），一路設定到你自己的 Ubuntu 電腦上的任何 harness agent（我用的是 Hermes Agent），並連接任何 LLM 與其預設的上下文長度。我自己使用的是 Qwen4-35B-A3B，上下文長度 1M，並支援工具呼叫（tool calling）。
 
-> **注意：** 以下所有步驟都來自個人的反覆試錯。如果遇到任何問題，請寄信到 `<your-contact-email>` 告訴我。
+> **注意：** 以下所有步驟都來自個人的反覆試錯。如果遇到任何問題，請寄信到 `kelvin277orlin@gmail.com` 告訴我。
 
 ## 總覽
 
