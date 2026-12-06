@@ -94,7 +94,8 @@ launch_ssh_cloudflared(password="CHOOSE-A-STRONG-PASSWORD")
 
 ```python
 import os
-pubkey = "ssh-ed25519 AAAA... you@host"
+from google.colab import userdata
+pubkey = userdata.get('SSH_PUB_KEY')
 os.makedirs("/root/.ssh", exist_ok=True)
 open("/root/.ssh/authorized_keys", "a").write(pubkey.strip() + "\n")
 os.chmod("/root/.ssh", 0o700); os.chmod("/root/.ssh/authorized_keys", 0o600)
